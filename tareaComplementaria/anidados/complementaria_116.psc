@@ -2,9 +2,9 @@ Algoritmo complementaria_116
 	//quiero registrar las compras de varios clientes hasta finalizar la jornada para 
 	//calcular el total a pagar y aplicar un descuento cuando la compra supere los $100.000
 	Definir compra, total, descuento, finalJornada Como Real
-	Definir op, cont Como Entero
+	Definir op, clientes Como Entero
 	finalJornada <- 0
-	cont <- 0
+	clientes <- 0
 	
 	Repetir
 		Escribir "Ingrese el valor de la compra: "
@@ -21,12 +21,12 @@ Algoritmo complementaria_116
 		
 		Escribir "TOTAL A PAGAR: $" ,total
 		finalJornada <- finalJornada + total
-		cont <- cont + 1
+		clientes <- clientes + 1
 		
 		Escribir "Desea agregar otro cliente? (1.Si- 2.NO)"
 		Leer op
 		
 	Hasta Que op = 2
-	Escribir "TOTAL CLIENTES: " ,cont
+	Escribir "TOTAL CLIENTES: " ,clientes
 	Escribir "TOTAL DE LA JORNADA: $" , finalJornada
 FinAlgoritmo
